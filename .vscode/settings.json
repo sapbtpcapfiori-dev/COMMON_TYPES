@@ -1,0 +1,10 @@
+{
+    "actions": [
+        {
+            "id": "openReadmeFile",
+            "actionType": "FILE",
+            "uri": "file:///home/user/projects/COMMON_TYPES/.gen/generation.log"
+        }
+    ],
+    "files.autoSave": "afterDelay"
+}
